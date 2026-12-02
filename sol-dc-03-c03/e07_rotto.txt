@@ -1,0 +1,12 @@
+/* Prova per l'esercizio 3.7: lo stesso sorgente con un errore alla riga 9,
+ * dove la tonda si chiude mentre la quadra e' ancora aperta. Le parentesi
+ * dei commenti e delle stringhe non contano: ) ] } */
+#include <stdio.h>
+
+int main(void) {
+    int a[] = { 3, 4, 5 };
+    const char *faccina = ":-(";       /* questa tonda non e' un errore */
+    int x = (a[0)];
+    printf("%s %d\n", faccina, x);
+    return 0;
+}

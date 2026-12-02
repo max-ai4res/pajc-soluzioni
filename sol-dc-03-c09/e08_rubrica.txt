@@ -1,0 +1,11 @@
+rubrica 1
+Greta;0301234567;collega; ufficio 12
+Max;3331234567;
+Loretta;+39030555123;chiamare dopo le 18
+riga senza separatori
+Nami;;manca il numero
+Max Secondo;3330000000;uno spazio nel nome
+Loretta;0309999999
+;0301111111;manca il nome
+GretaConUnNomeDavveroTroppoLungoPerLaRubrica;0302222222;nome oltre i 31 caratteri
+Nami;0307654321;l'ultima riga, senza a capo

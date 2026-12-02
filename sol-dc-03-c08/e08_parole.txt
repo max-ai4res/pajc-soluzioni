@@ -1,0 +1,3 @@
+il perno sta nel mezzo e Max ordina la lista
+poi la ordina max di nuovo
+La lista resta in ordine e IL perno non serve

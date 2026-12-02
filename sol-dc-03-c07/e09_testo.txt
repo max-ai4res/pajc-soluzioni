@@ -1,0 +1,9 @@
+Greta scrive un messaggio a Loretta: "Porta il libro, ci vediamo dopo la
+lezzione in biblioteca". Loretta non risponde subbito; legge il mesaggio la
+sera, e risponde: "Domani!"
+
+Max cerca una parola nel dizionario e non la trova. Nami la cerca in un array
+ordinato (con la ricerca binaria) e la trova subito - prima di Max. Che parola
+cerca Max? "Lezzione", con due zeta: nel dizionario non ci sara' mai, e il
+mesaggio di Greta ha la stessa parola. Mesaggio, lezzione, subbito... 3 parole
+su 100 che un dizionario ordinato trova in 6 confronti.

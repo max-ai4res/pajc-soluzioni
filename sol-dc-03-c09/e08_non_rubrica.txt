@@ -1,0 +1,2 @@
+lista della spesa
+Greta;0301234567;questa riga sembra buona, ma il file non e' una rubrica

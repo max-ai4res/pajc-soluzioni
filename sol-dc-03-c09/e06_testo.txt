@@ -1,0 +1,6 @@
+Greta ha scritto a Loretta:
+	porta il libro; e la penna.
+
+Nami   e Max   arrivano dopo,  con due spazi
+e una riga che finisce con uno spazio 
+fine

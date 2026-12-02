@@ -1,0 +1,9 @@
+Una lista concatenata tiene i suoi elementi in nodi sparsi nella memoria.
+La lista vuota e' una lista come le altre: la Lista senza nodi.
+Ogni nodo contiene un valore e il collegamento al nodo che segue.
+
+Un anello invece tiene gli elementi in un array, uno accanto all'altro.
+L'anello ha una testa che avanza: arrivata in fondo all'ANELLO ricomincia.
+Greta sceglie la lista quando deve togliere dal mezzo; Max sceglie
+l'anello quando conosce la capacita' e gli basta la testa.
+Loretta e Nami misurano, e solo dopo scelgono: lista o anello?

@@ -1,0 +1,3 @@
+tre righe si vedono
+due a capo si contano
+l'ultima non ha l'a capo
